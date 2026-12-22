@@ -55,7 +55,7 @@ img {
 /* Header en navigatie */
 
 .header-home {
-    background-image: url("../images/hero-background.png");
+    background-image: linear-gradient( rgba(58, 49, 49, 0.4), rgba(58, 49, 49, 0.6)), url("../images/hero-background.png");
     background-size: cover;
     background-position: center;
     color: white;
@@ -155,4 +155,51 @@ img {
 
 #burger:checked ~ .menu .menu-close {
     display: block;
+}
+/* Hero */
+
+.header-text {
+    padding: 48px 24px 100px;
+}
+
+.header-text h1 {
+    margin-bottom: 24px;
+}
+
+.header-text p {
+    margin-bottom: 24px;
+}
+
+.header-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+/* Knoppen */
+
+.btn-green {
+    display: block;
+    background-color: #aeb386;
+    color: #3a3131;
+    padding: 14px 24px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+.btn-outline {
+    display: block;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 24px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+.btn-dark {
+    display: block;
+    background-color: #3a3131;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 40px;
+    text-align: center;
 }
