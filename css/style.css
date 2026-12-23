@@ -375,3 +375,157 @@ footer p {
 .footer-contact img {
     width: 24px;
 }
+/* Tablet */
+
+@media (min-width: 768px) {
+    body {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    h1 {
+        font-size: 48px;
+        line-height: 60px;
+    }
+
+    h2 {
+        font-size: 40px;
+        line-height: 56px;
+    }
+
+    h3 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .navigation {
+        padding: 32px 40px;
+    }
+
+    .logo {
+        width: 176px;
+    }
+
+    .header-text {
+        padding: 64px 40px 120px;
+    }
+
+    .header-buttons {
+        flex-direction: row;
+    }
+        .features {
+        grid-template-columns: repeat(4, 1fr);
+        margin: -48px 40px 48px;
+        padding: 32px 24px;
+    }
+
+    .feature p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .feature img {
+        width: 48px;
+    }
+
+    .about {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 32px;
+        margin: 0 40px 48px;
+    }
+
+    .about img {
+        width: 45%;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+        .problem {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 32px;
+        margin: 0 40px 48px;
+    }
+
+    .problem-text {
+        flex: 1;
+    }
+
+    .problem-item p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .flower {
+        width: 25%;
+    }
+
+    .solution {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        margin: 0 40px 32px;
+        padding: 32px;
+    }
+
+    .stars {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+
+    .solution-text {
+        flex: 1;
+    }
+
+    .solution-text p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+        .trial {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        margin: 0 40px 48px;
+        padding: 32px;
+    }
+
+    .trial-text {
+        flex: 1;
+    }
+
+    .trial-text p {
+        margin-bottom: 0;
+    }
+
+    .trial .btn-dark {
+        flex-shrink: 0;
+    }
+
+    footer {
+        padding: 40px;
+    }
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-logo {
+        width: 160px;
+    }
+
+    footer p {
+        margin-bottom: 0;
+        font-size: 16px;
+    }
+
+    .footer-contact {
+        font-size: 16px;
+    }
+}
