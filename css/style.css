@@ -12,6 +12,7 @@ body {
     line-height: 24px;
     background-color: white;
     color: #3a3131;
+    overflow-x: hidden;
 }
 
 h1 {
@@ -117,7 +118,7 @@ img {
     padding: 110px 24px 24px;
     overflow-y: auto;
     z-index: 9;
-    transition: all 0.3s ease-in-out;
+    transition: right 0.3s ease-in-out;
 }
 
 .nav-links a {
@@ -527,5 +528,282 @@ footer p {
 
     .footer-contact {
         font-size: 16px;
+    }
+}
+/* Desktop */
+
+@media (min-width: 1200px) {
+    .navigation {
+        padding: 0 80px;
+    }
+
+    .logo {
+        width: 216px;
+        flex-shrink: 0;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .nav-links {
+        position: static;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        background-color: transparent;
+        width: auto;
+        height: auto;
+        padding: 0;
+        gap: 8px;
+        overflow: visible;
+        transition: none;
+    }
+
+    .nav-links a {
+        border: none;
+        font-size: 16px;
+        padding: 12px 16px;
+    }
+
+    .header-home .nav-links a {
+        color: white;
+    }
+
+    .nav-links .nav-gratis {
+        display: block;
+        background-color: #e1d9cd;
+        color: #3a3131;
+        margin-left: 80px;
+        padding: 16px 32px;
+    }
+
+    .header-home .nav-links .nav-gratis {
+        color: #3a3131;
+    }
+
+    .header-home {
+        background-image: linear-gradient(
+            rgba(58, 49, 49, 0.3),
+            rgba(58, 49, 49, 0.8)
+        ), url("../images/hero-background.png");
+    }
+
+    .header-text {
+        padding: 80px 80px 160px;
+    }
+
+    .header-text h1 {
+        font-size: 112px;
+        line-height: 120px;
+        margin-bottom: 48px;
+    }
+
+    .header-text p {
+        font-size: 20px;
+        line-height: 30px;
+        max-width: 650px;
+        margin-bottom: 48px;
+    }
+
+    .header-buttons a {
+        font-size: 18px;
+    }
+
+    .features {
+        margin: -100px 80px 64px;
+        padding: 48px 32px;
+        border-radius: 100px;
+    }
+
+    .feature img {
+        width: 56px;
+    }
+
+    .feature p {
+        font-size: 18px;
+        line-height: 26px;
+    }
+        /* Wat is Bloomi? */
+
+    .about {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 40px;
+        margin: 0 80px 64px;
+        padding: 0;
+    }
+
+    .about-image {
+        width: 44%;
+    }
+
+    .about-image img {
+        width: 100%;
+        border-radius: 32px;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+
+    .about-text h2 {
+        font-size: 64px;
+        line-height: 76px;
+        margin-bottom: 32px;
+    }
+
+    .about-text p {
+        font-size: 20px;
+        line-height: 30px;
+        margin-bottom: 8px;
+    }
+
+    .about-text .btn-green {
+        margin-top: 24px;
+        font-size: 18px;
+        padding: 16px 32px;
+    }
+
+    /* Herken je dit? */
+
+    .problem {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 32px;
+        margin: 0 80px 64px;
+        padding: 0;
+    }
+
+    .problem-text {
+        flex: 1;
+    }
+
+    .problem h2 {
+        font-size: 64px;
+        line-height: 76px;
+        margin-bottom: 32px;
+    }
+
+    .problem-item {
+        gap: 24px;
+        margin-bottom: 32px;
+    }
+
+    .problem-item img {
+        width: 48px;
+    }
+
+    .problem-item p {
+        font-size: 18px;
+        line-height: 26px;
+        padding: 12px 24px;
+        border-radius: 40px;
+    }
+
+    .flower {
+        width: 320px;
+        margin: 0;
+    }
+
+    /* De oplossing Bloomi */
+
+    .solution {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 48px;
+        margin: 0 80px 64px;
+        padding: 48px 80px;
+        border-radius: 120px;
+    }
+
+    .solution-stars {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin: 0;
+    }
+
+    .solution-stars img {
+        width: 48px;
+    }
+
+    .solution-text h2 {
+        font-size: 72px;
+        line-height: 84px;
+        margin-bottom: 24px;
+    }
+
+    .solution-text p {
+        font-size: 20px;
+        line-height: 30px;
+        max-width: 650px;
+    }
+
+    /* Gratis proberen */
+
+    .trial {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        margin: 0 80px 96px;
+        padding: 48px 80px;
+        border-radius: 120px;
+    }
+
+    .trial-text h2 {
+        font-size: 64px;
+        line-height: 76px;
+        margin-bottom: 8px;
+    }
+
+    .trial-text p {
+        font-size: 20px;
+        line-height: 30px;
+        margin-bottom: 0;
+    }
+
+    .trial .btn-dark {
+        font-size: 18px;
+        padding: 16px 32px;
+        flex-shrink: 0;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 64px 80px 32px;
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .footer-logo {
+        width: 160px;
+        margin-bottom: 16px;
+    }
+
+    .footer-contact {
+        font-size: 18px;
+        gap: 16px;
+    }
+
+    .footer-contact img {
+        width: 24px;
+    }
+
+    footer p {
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 0;
     }
 }
