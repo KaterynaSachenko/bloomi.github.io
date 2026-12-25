@@ -1078,3 +1078,519 @@ footer p {
         width: 100%;
     }
 }
+
+/* Functies - Mobile */
+
+.functions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 0 24px 48px;
+}
+
+.function-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    border-radius: 24px;
+    min-width: 0;
+}
+
+.function-card h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 30px;
+    margin-bottom: 8px;
+}
+
+.function-card p {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.function-card h3 {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 28px;
+}
+
+
+/* Gesprekssimulaties */
+
+.conversation {
+    background-color: #e1d9cd;
+}
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.messages p {
+    padding: 16px 24px;
+    border-radius: 32px;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.message-blue {
+    background-color: #83a0ae;
+    align-self: flex-start;
+}
+
+.message-green {
+    background-color: #aeb386;
+    align-self: flex-end;
+}
+
+
+/* Dagelijkse streaks */
+
+.streak {
+    background-color: #aeb386;
+    gap: 16px;
+}
+
+.streak-count {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.streak-count img {
+    width: 64px;
+    height: 64px;
+    padding: 16px;
+    background-color: #e1d9cd;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.streak-count p {
+    font-size: 18px;
+}
+
+.streak-count span {
+    font-size: 48px;
+    line-height: 56px;
+}
+
+.streak h2 {
+    margin-bottom: 0;
+}
+
+.streak-days {
+    display: flex;
+    justify-content: space-between;
+}
+
+.day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.day p {
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    background-color: #e1d9cd;
+    border-radius: 50%;
+}
+
+.dot.completed {
+    background-color: #3a3131;
+}
+
+
+/* Echte situaties */
+
+.situations {
+    background-color: #aeb386;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.situations img {
+    width: 64px;
+    flex-shrink: 0;
+}
+
+
+/* Voortgang */
+
+.progress {
+    background-color: #83a0ae;
+}
+
+.progress-info p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.progress-info span {
+    font-size: 56px;
+    line-height: 64px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background-color: #e1d9cd;
+    border-radius: 24px;
+}
+
+.progress-fill {
+    width: 40%;
+    height: 100%;
+    background-color: #7d8574;
+    border-radius: 24px;
+}
+
+
+/* Persoonlijke feedback */
+
+.feedback {
+    background-color: #e1d9cd;
+}
+
+.feedback-example {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.feedback-example img {
+    width: 64px;
+    flex-shrink: 0;
+}
+
+.feedback-message {
+    background-color: #83a0ae;
+    padding: 16px;
+    border-radius: 24px;
+    flex: 1;
+}
+
+.feedback-message h3 {
+    margin-bottom: 8px;
+}
+
+
+/* Moeilijkheidsniveaus */
+
+.difficulty {
+    background-color: #aeb386;
+}
+
+.difficulty-levels {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.level img {
+    width: 64px;
+    max-width: 100%;
+}
+
+.level p {
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+/* Jouw profiel */
+
+.profile {
+    background-color: #aeb386;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.profile img {
+    width: 64px;
+    flex-shrink: 0;
+}
+
+
+/* Challenges */
+
+.challenges {
+    background-color: #83a0ae;
+}
+
+.challenge-example {
+    background-color: #e1d9cd;
+    border-radius: 24px;
+    padding: 24px 32px;
+}
+
+.challenge-example p {
+    margin-bottom: 8px;
+}
+
+.challenge-example h3 {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+/* Functies - Tablet */
+
+@media (min-width: 768px) {
+
+    .functions {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin: 0 40px 72px;
+    }
+
+    .function-card {
+        padding: 32px;
+        border-radius: 32px;
+        min-height: 260px;
+        justify-content: space-between;
+    }
+
+    .function-card h2 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .function-card p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .conversation {
+        grid-column: span 2;
+    }
+
+    .streak {
+        grid-column: span 1;
+    }
+
+    .situations {
+        grid-column: span 1;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .progress {
+        grid-column: span 2;
+    }
+
+    .feedback {
+        grid-column: span 2;
+    }
+
+    .difficulty {
+        grid-column: span 1;
+    }
+
+    .profile {
+        grid-column: span 1;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .challenges {
+        grid-column: span 2;
+    }
+
+    .messages {
+        gap: 16px;
+    }
+
+    .streak-count img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .day {
+        gap: 8px;
+    }
+
+    .day p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .progress-info span {
+        font-size: 64px;
+        line-height: 72px;
+    }
+
+    .feedback-message {
+        padding: 24px;
+    }
+
+    .level {
+        min-width: 0;
+    }
+
+    .level img {
+        width: 64px;
+    }
+
+    .level p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .challenge-example {
+        padding: 32px;
+    }
+}
+
+/* Functies - Desktop */
+
+@media (min-width: 1200px) {
+
+    .functions {
+        gap: 24px;
+        margin: 0 80px 96px;
+    }
+
+    .function-card {
+        padding: 40px;
+        min-height: 280px;
+        border-radius: 32px;
+        gap: 24px;
+    }
+
+    .function-card h2 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .function-card p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .conversation,
+    .progress,
+    .feedback,
+    .challenges {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .conversation .function-text,
+    .progress .function-text,
+    .feedback .function-text,
+    .challenges .function-text {
+        width: 45%;
+    }
+
+    .messages,
+    .progress-info,
+    .feedback-example,
+    .challenge-example {
+        width: 50%;
+        min-width: 0;
+    }
+
+    .messages {
+        gap: 20px;
+    }
+
+    .messages p {
+        font-size: 18px;
+        line-height: 26px;
+        padding: 16px 24px;
+    }
+
+    .streak-count span {
+        font-size: 56px;
+        line-height: 64px;
+    }
+
+    .streak-count p {
+        font-size: 18px;
+    }
+
+    .streak h2 {
+        margin-bottom: 0;
+    }
+
+    .dot {
+        width: 18px;
+        height: 18px;
+    }
+
+    .day p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .progress-info span {
+        font-size: 64px;
+        line-height: 72px;
+    }
+
+    .progress-info p {
+        margin-bottom: 16px;
+    }
+
+    .feedback-example {
+        gap: 24px;
+    }
+
+    .feedback-example img {
+        width: 80px;
+    }
+
+    .feedback-message {
+        padding: 24px;
+    }
+
+    .feedback-message h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .level img {
+        width: 72px;
+    }
+
+    .level p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .challenge-example {
+        padding: 32px;
+        box-sizing: border-box;
+    }
+
+    .challenge-example h3 {
+        font-size: 24px;
+        line-height: 34px;
+    }
+}
