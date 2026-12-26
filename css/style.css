@@ -65,6 +65,9 @@ img {
 .header-light {
     background-color: white;
     color: #3a3131;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .navigation {
@@ -141,7 +144,6 @@ img {
 
 #burger:checked ~ nav {
     right: 0;
-    box-shadow: -100px 0 0 100px rgba(0, 0, 0, 0.35);
 }
 
 #burger:checked ~ .menu {
@@ -534,8 +536,9 @@ footer p {
 
 @media (min-width: 1200px) {
     .navigation {
-        padding: 0 80px;
-    }
+    padding: 0 80px;
+    gap: 0;
+}
 
     .logo {
         width: 216px;
@@ -547,18 +550,20 @@ footer p {
     }
 
     .nav-links {
-        position: static;
-        flex-direction: row;
-        align-items: center;
-        justify-content: flex-end;
-        background-color: transparent;
-        width: auto;
-        height: auto;
-        padding: 0;
-        gap: 8px;
-        overflow: visible;
-        transition: none;
-    }
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+    width: 100%;
+    height: auto;
+    padding: 0;
+    gap: 8px;
+    overflow: visible;
+    transition: none;
+}
+.nav-links a:first-child {
+    margin-left: auto;
+}
 
     .nav-links a {
         border: none;
@@ -571,12 +576,12 @@ footer p {
     }
 
     .nav-links .nav-gratis {
-        display: block;
-        background-color: #e1d9cd;
-        color: #3a3131;
-        margin-left: 80px;
-        padding: 16px 32px;
-    }
+    display: block;
+    background-color: #e1d9cd;
+    color: #3a3131;
+    margin-left: auto;
+    padding: 16px 32px;
+}
 
     .header-home .nav-links .nav-gratis {
         color: #3a3131;
@@ -2546,5 +2551,117 @@ footer p {
     .chosen-plan {
         font-size: 18px;
         line-height: 26px;
+    }
+}
+/* Account aangemaakt - Mobile */
+
+.welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 24px 96px;
+}
+
+.welcome-flower {
+    width: 160px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.welcome h1 {
+    font-size: 42px;
+    line-height: 48px;
+    margin-bottom: 24px;
+}
+
+.welcome p {
+    font-size: 16px;
+    line-height: 26px;
+    max-width: 380px;
+    margin-bottom: 24px;
+}
+
+.welcome .btn-dark {
+    font-size: 16px;
+    padding: 16px 24px;
+}
+/* Account aangemaakt - Tablet Portrait */
+
+@media (min-width: 768px) {
+    .welcome {
+        padding: 96px 40px 112px;
+    }
+
+    .welcome-flower {
+        width: 180px;
+    }
+
+    .welcome h1 {
+        font-size: 64px;
+        line-height: 72px;
+    }
+
+    .welcome p {
+        font-size: 18px;
+        line-height: 28px;
+        max-width: 500px;
+    }
+}
+/* Account aangemaakt - Tablet Landscape */
+
+@media (min-width: 1024px) {
+    .welcome {
+        padding: 96px 40px 120px;
+    }
+
+    .welcome-flower {
+        width: 200px;
+    }
+
+    .welcome h1 {
+        font-size: 88px;
+        line-height: 96px;
+    }
+
+    .welcome p {
+        font-size: 20px;
+        line-height: 30px;
+        max-width: 650px;
+    }
+
+    .welcome .btn-dark {
+        font-size: 18px;
+        padding: 16px 32px;
+    }
+}
+/* Account aangemaakt - Laptop and Desktop */
+
+@media (min-width: 1200px) {
+    .welcome {
+        padding: 144px 80px;
+    }
+
+    .welcome-flower {
+        width: 200px;
+        margin-bottom: 24px;
+    }
+
+    .welcome h1 {
+        font-size: 104px;
+        line-height: 112px;
+        margin-bottom: 32px;
+    }
+
+    .welcome p {
+        font-size: 22px;
+        line-height: 34px;
+        max-width: 650px;
+        margin-bottom: 48px;
+    }
+
+    .welcome .btn-dark {
+        font-size: 18px;
+        padding: 16px 32px;
     }
 }
