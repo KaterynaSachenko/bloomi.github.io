@@ -132,9 +132,14 @@ img {
     border: 4px solid #7d8574;
     border-radius: 40px;
 }
+.nav-links a:hover {
+    background-color: #e1d9cd;
+    color: #3a3131;
+}
 
-.nav-links .active {
+.nav-links a.active {
     background-color: #aeb386;
+    color: #3a3131;
     border-color: #aeb386;
 }
 
