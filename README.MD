@@ -41,4 +41,4 @@
 - [x] Heb ik mijn bestanden geüpload naar **GitHub Pages**?
 - [x] Heb ik de link naar mijn website gedeeld met mijn docent?
 - [x] Heb ik mijn code geupload in ZIP?
-- [x] Heb ik mijn publieke figma gedeeld met mijn docent?
+- [X] Heb ik mijn publieke figma gedeeld met mijn docent?
