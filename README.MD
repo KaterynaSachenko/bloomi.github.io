@@ -42,3 +42,13 @@
 - [x] Heb ik de link naar mijn website gedeeld met mijn docent?
 - [x] Heb ik mijn code geupload in ZIP?
 - [X] Heb ik mijn publieke figma gedeeld met mijn docent?
+
+## 8. Links
+
+Online website (GitHub Pages):
+
+https://katerynasachenko.github.io/bloomi.github.io/
+
+Publiek Figma-ontwerp:
+
+https://www.figma.com/design/iSsj2mHcixt2LWqTUF4OJN/Sachenko-Kateryna-Bloomi-Website?node-id=4643-18399&t=aCKFJoW6BslBu1Q6-1
